@@ -1,0 +1,76 @@
+# Kartičkář
+
+> Kartičkář je služba pro místní podniky, která zákazníkům dává digitální věrnostní karty v Apple a Google peněžence. Zákazník si kartu přidá jedním klepnutím, bez aplikace. Obsluha připisuje razítka, body a odměny skenováním QR kódu v prohlížeči na jakémkoli mobilu, tabletu nebo počítači. Prvních 14 dní je zdarma, bez platební karty.
+
+Web je v češtině. Právní dokumenty (podmínky použití, zásady ochrany osobních údajů, smlouva o předplatném, zásady přijatelného užívání, cookies a privátní značky) jsou v angličtině.
+
+## Co služba umí
+
+- [Úvodní stránka](https://kartickar.cz/): přehled služby, ukázky karet, ceník a srovnání tarifů
+- 8 typů karet: razítkové, předplacené, cashback, slevové, dárkové poukazy, kupónové, členské a odměnové
+- Push zprávy zdarma na zamčenou obrazovku zákazníka, automatické zprávy a sběr Google recenzí
+- Skener v prohlížeči (PWA), napojení na pokladny a rezervační systémy (Square, Toast, Lightspeed, Shopify, Altegio, Zapier, API), databáze zákazníků s RFM segmentací
+- Tři tarify (Základní, Standardní, Profesionální), od 499 Kč měsíčně + DPH při roční platbě
+
+## Pro které obory
+
+Každý obor má vlastní stránku a pod ní stránky pro jednotlivé typy podniků.
+
+- [Jídlo a nápoje](https://kartickar.cz/jidlo-a-napoje/)
+  - [Restaurace](https://kartickar.cz/jidlo-a-napoje/restaurace/): body za útratu, odměny a dárkové poukazy
+  - [Kavárny](https://kartickar.cz/jidlo-a-napoje/kavarny/): razítka za kávu a odměna po sérii
+  - [Bary a hospody](https://kartickar.cz/jidlo-a-napoje/bary-a-hospody/): cashback a bonusy pro stálé hosty
+  - [Coffee shopy](https://kartickar.cz/jidlo-a-napoje/coffee-shopy/): předplacené balíčky káv a razítka
+  - [Food trucky](https://kartickar.cz/jidlo-a-napoje/food-trucky/): razítka v telefonu místo papírových karet
+  - [Fastfoody](https://kartickar.cz/jidlo-a-napoje/fastfoody/): kupón na první objednávku a rychlá razítka
+
+- [Zdraví a wellness](https://kartickar.cz/zdravi-a-wellness/)
+  - [Kosmetické salony](https://kartickar.cz/zdravi-a-wellness/kosmeticke-salony/): kupón na první ošetření a předplacené balíčky
+  - [Nehtová studia](https://kartickar.cz/zdravi-a-wellness/nehtova-studia/): razítka za doplnění a připomínka termínu
+  - [Kadeřnictví](https://kartickar.cz/zdravi-a-wellness/kadernictvi/): slevové úrovně a zpráva po 30 dnech bez návštěvy
+  - [Spa](https://kartickar.cz/zdravi-a-wellness/spa/): dárkové poukazy a permanentky
+  - [Wellness centra](https://kartickar.cz/zdravi-a-wellness/wellness-centra/): členství s hlídáním platnosti
+  - [Posilovny a jógová studia](https://kartickar.cz/zdravi-a-wellness/posilovny-a-jogova-studia/): balíčky vstupů a členské karty
+
+- [Pohostinství](https://kartickar.cz/pohostinstvi/)
+  - [Hotely](https://kartickar.cz/pohostinstvi/hotely/): úrovně věrnosti pro stálé hosty
+  - [Penziony](https://kartickar.cz/pohostinstvi/penziony/): kupón na druhý pobyt a doporučení od hostů
+  - [Resorty](https://kartickar.cz/pohostinstvi/resorty/): dárkové poukazy na pobyt nebo wellness
+  - [Cestovní agentury](https://kartickar.cz/pohostinstvi/cestovni-agentury/): slevové úrovně a odměna za doporučení
+  - [Dobrodružný turismus](https://kartickar.cz/pohostinstvi/dobrodruzny-turismus/): kupón na první výpravu a balíčky aktivit
+
+- [Medicína](https://kartickar.cz/medicina/)
+  - [Lékárny](https://kartickar.cz/medicina/lekarny/): bodová karta za nákupy a odměny na úrovních
+  - [Zubní kliniky](https://kartickar.cz/medicina/zubni-kliniky/): připomínka pravidelné prohlídky a doporučení
+  - [Kliniky primární péče](https://kartickar.cz/medicina/kliniky-primarni-pece/): zpětná vazba po návštěvě a doporučovací program
+  - [Med spa](https://kartickar.cz/medicina/med-spa/): předplacené balíčky ošetření a kupón na první návštěvu
+  - [Optické obchody](https://kartickar.cz/medicina/opticke-obchody/): body za nákup a cashback na brýle a čočky
+
+- [Profesionální služby](https://kartickar.cz/profesionalni-sluzby/)
+  - [Právnické a účetní firmy](https://kartickar.cz/profesionalni-sluzby/pravnicke-a-ucetni-firmy/): předplacené balíčky služeb a doporučení od klientů
+  - [Realitní kanceláře](https://kartickar.cz/profesionalni-sluzby/realitni-kancelare/): odměna za tip, který vede k obchodu
+  - [Autoservisy](https://kartickar.cz/profesionalni-sluzby/autoservisy/): předplacené servisní balíčky a připomínky termínu
+  - [Úklidové služby](https://kartickar.cz/profesionalni-sluzby/uklidove-sluzby/): balíčky úklidů předem a členství
+
+- [Maloobchod](https://kartickar.cz/maloobchod/)
+  - [Obchody s oblečením](https://kartickar.cz/maloobchod/obchody-s-oblecenim/): slevové úrovně a bodová karta
+  - [Butiky](https://kartickar.cz/maloobchod/butiky/): VIP úrovně a kupón pro nové zákaznice
+  - [Obuv](https://kartickar.cz/maloobchod/obuv/): body za nákup a sezónní kampaně
+  - [Sportovní oblečení](https://kartickar.cz/maloobchod/sportovni-obleceni/): cashback a doporučení od zákazníků
+  - [Nábytek](https://kartickar.cz/maloobchod/nabytek/): dárkové poukazy a doporučení od zákazníků
+  - [Potraviny a další zboží](https://kartickar.cz/maloobchod/potraviny-a-dalsi-zbozi/): cashback, razítka a body z pokladny
+
+## Právní dokumenty a GDPR
+
+- [GDPR](https://kartickar.cz/gdpr/)
+  - [Podmínky použití](https://kartickar.cz/gdpr/podminky-pouziti/)
+  - [Zásady ochrany osobních údajů](https://kartickar.cz/gdpr/zasady-ochrany-osobnich-udaju/)
+  - [Smlouva o předplatném](https://kartickar.cz/gdpr/smlouva-o-predplatnem/)
+  - [Zásady používání cookies](https://kartickar.cz/gdpr/zasady-cookies/)
+  - [Zásady přijatelného užívání](https://kartickar.cz/gdpr/zasady-prijatelneho-uzivani/)
+  - [Zásady privátní značky](https://kartickar.cz/gdpr/zasady-privatni-znacky/)
+
+## Kontakt
+
+- E-mail: info@kartickar.cz
+- Registrace a přihlášení: https://panel.kartickar.cz

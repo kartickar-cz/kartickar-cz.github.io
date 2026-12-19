@@ -1,0 +1,13 @@
+title: "Kartičkář"
+description: "Digitální věrnostní karty pro místní podniky v Apple a Google peněžence."
+url: "https://kartickar.cz"
+baseurl: ""
+lang: cs
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-redirect-from
+
+exclude:
+  - README.md

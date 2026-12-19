@@ -1,1 +1,1 @@
-# kartickar-cz.github.io
+# https://kartickar.cz
